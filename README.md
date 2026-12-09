@@ -18,12 +18,3 @@ Proyek kelompok Rekayasa Perangkat Lunak (RPL 52338), Topik 4.
 | M1 Perencanaan elisitasi (Word) | [Unduh docx](M1_Perencanaan_Elisitasi_Observasi_Topik4.docx) |
 | M2 Laporan elisitasi | [Laporan elisitasi](docs/m2-laporan-elisitasi.md) |
 | M4 Log prompt | [Log prompt](docs/log-prompt.md) |
-
-docs/
-├── SRS.md
-├── gambar/            (usecase.png, wireframe.png)
-├── teknologi.md
-├── log-prompt.md
-├── asumsi-ai.md
-└── model-data.md      (dibuat AI di Prompt 2)
-app/                   (kode aplikasi dari AI)
